@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+
+<concept id="common-errors">
+    <title>Common Authentication Errors</title>
+
+    <conbody>
+        <p>Users may encounter the following issues:</p>
+        <ul>
+            <li>Incorrect username or password</li>
+            <li>Locked account after multiple failed attempts</li>
+            <li>Session timeout</li>
+        </ul>
+
+        <p>Users should verify credentials or contact an administrator if issues persist.</p>
+    </conbody>
+</concept>
