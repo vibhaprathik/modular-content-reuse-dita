@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+
+<task id="login-steps">
+    <title>Login Steps</title>
+
+    <taskbody>
+        <steps>
+
+            <step id="step-open-app">
+                <cmd>Open the application.</cmd>
+            </step>
+
+            <step id="step-enter-username">
+                <cmd>Enter your username.</cmd>
+            </step>
+
+            <step id="step-enter-password">
+                <cmd>Enter your password.</cmd>
+            </step>
+
+            <step id="step-click-login">
+                <cmd>Click the Login button.</cmd>
+            </step>
+
+        </steps>
+    </taskbody>
+</task>
