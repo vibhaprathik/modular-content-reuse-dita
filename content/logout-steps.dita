@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+
+<task id="logout-steps">
+    <title>Logout Steps</title>
+
+    <taskbody>
+        <steps>
+
+            <step id="step-open-menu">
+                <cmd>Open the user menu.</cmd>
+            </step>
+
+            <step id="step-click-logout">
+                <cmd>Select the Logout option.</cmd>
+            </step>
+
+            <step id="step-confirm-logout">
+                <cmd>Confirm logout if prompted.</cmd>
+            </step>
+
+        </steps>
+    </taskbody>
+</task>
