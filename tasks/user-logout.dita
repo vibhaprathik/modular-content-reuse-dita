@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+
+<task id="user-logout">
+    <title>User Logout</title>
+
+    <taskbody>
+        <steps>
+            <step conref="../content/logout-steps.dita#step-open-menu"/>
+            <step conref="../content/logout-steps.dita#step-click-logout"/>
+            <step conref="../content/logout-steps.dita#step-confirm-logout"/>
+        </steps>
+    </taskbody>
+</task>
