@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+
+<task id="admin-login">
+    <title>Admin Login</title>
+
+    <taskbody>
+        <steps>
+            <step conref="../content/login-steps.dita#step-open-app"/>
+            <step conref="../content/login-steps.dita#step-enter-username"/>
+            <step conref="../content/login-steps.dita#step-enter-password"/>
+            <step conref="../content/login-steps.dita#step-click-login"/>
+        </steps>
+
+        <result>
+            <p>Admin users gain access to administrative features after login.</p>
+        </result>
+    </taskbody>
+</task>
